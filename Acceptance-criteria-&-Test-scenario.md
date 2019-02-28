@@ -16,8 +16,7 @@ As an anonymous user, I want to generate an order using a coupon, so I can get a
 
 
 
-Given I am an anonymous user 
-
+Given I am an anonymous user<br/>
 And   I add some products to the cart
 
 And   I open the cart page
