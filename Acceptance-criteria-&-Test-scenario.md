@@ -17,18 +17,29 @@ As an anonymous user, I want to generate an order using a coupon, so I can get a
 
 
 Given I am an anonymous user 
+
 And   I add some products to the cart
+
 And   I open the cart page
+
 And   I click “Checkout”
 
 When  I apply coupon code on Customer information step
+
 Then  I expect that the values of Discount, Taxes and Total are changed correspondingly
+
 When  I remove coupon code on Customer information step
+
 Then  I expect that the values of Discount, Taxes and Total are returned back
 
 When  I apply coupon code on Customer information step
+
 And   I fill out the customer info form
+
 And   I fill out the shipping form
+
 And   I fill out the payment method form
+
 And   I finish the order
+
 Then  I see the coupon discount on the order information page
